@@ -4,7 +4,7 @@
     "name": "Web Usability Pack",
     "summary": "Pager at the bottom, page size and first/last page, undo/redo "
     "in forms, jump to missing required fields, Ctrl+S, pinned apps in the top bar and more",
-    "version": "19.0.1.2.0",
+    "version": "19.0.1.2.1",
     "category": "Web",
     "author": "Biricon IT Services GmbH",
     "website": "https://www.biricon.eu",

@@ -214,16 +214,19 @@ msgid "Pin apps from the app tiles to the top bar, like pinning to the taskbar i
 msgstr ""
 
 #. module: web_usability_pack
+#. odoo-javascript
 #: code:addons/web_usability_pack/static/src/pinned_apps/navbar_pinned.js:0
 msgid "right click to remove"
 msgstr ""
 
 #. module: web_usability_pack
+#. odoo-javascript
 #: code:addons/web_usability_pack/static/src/pinned_apps/app_menu_item_pin.js:0
 msgid "Remove from the top bar"
 msgstr ""
 
 #. module: web_usability_pack
+#. odoo-javascript
 #: code:addons/web_usability_pack/static/src/pinned_apps/app_menu_item_pin.js:0
 msgid "Pin to the top bar"
 msgstr ""
