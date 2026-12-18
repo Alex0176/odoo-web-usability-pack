@@ -188,3 +188,43 @@ msgid ""
 "When saving fails, open the tab of the first missing required field and "
 "focus it."
 msgstr "Schlägt das Speichern fehl, wird der Reiter des ersten fehlenden Pflichtfeldes geöffnet und das Feld fokussiert."
+
+#. module: web_usability_pack
+#: model:ir.model.fields,field_description:web_usability_pack.field_res_users__web_pinned_apps
+msgid "Pinned Apps"
+msgstr "Angepinnte Apps"
+
+#. module: web_usability_pack
+#: model:ir.model.fields,help:web_usability_pack.field_res_users__web_pinned_apps
+msgid "Technical names (XML ids) of the apps this user pinned to the top bar, separated by commas, in the order of pinning."
+msgstr "Technische Namen (XML-IDs) der Apps, die dieser Benutzer an die obere Leiste gepinnt hat, durch Komma getrennt, in der Reihenfolge des Anpinnens."
+
+#. module: web_usability_pack
+#: model:ir.model.fields,field_description:web_usability_pack.field_res_config_settings__web_usability_pinned_apps
+msgid "Pinned Apps in the Top Bar"
+msgstr "Angepinnte Apps in der oberen Leiste"
+
+#. module: web_usability_pack
+#: model:ir.model.fields,help:web_usability_pack.field_res_config_settings__web_usability_pinned_apps
+msgid "Let users pin apps from the app tiles to the top bar, like pinning to the taskbar in Windows."
+msgstr "Benutzer können Apps von den App-Kacheln an die obere Leiste pinnen, wie das Anpinnen an die Taskleiste in Windows."
+
+#. module: web_usability_pack
+#: model_terms:ir.ui.view,arch_db:web_usability_pack.res_config_settings_view_form
+msgid "Pin apps from the app tiles to the top bar, like pinning to the taskbar in Windows."
+msgstr "Apps von den App-Kacheln an die obere Leiste pinnen, wie das Anpinnen an die Taskleiste in Windows."
+
+#. module: web_usability_pack
+#: code:addons/web_usability_pack/static/src/pinned_apps/navbar_pinned.js:0
+msgid "right click to remove"
+msgstr "Rechtsklick zum Entfernen"
+
+#. module: web_usability_pack
+#: code:addons/web_usability_pack/static/src/pinned_apps/app_menu_item_pin.js:0
+msgid "Remove from the top bar"
+msgstr "Aus der oberen Leiste entfernen"
+
+#. module: web_usability_pack
+#: code:addons/web_usability_pack/static/src/pinned_apps/app_menu_item_pin.js:0
+msgid "Pin to the top bar"
+msgstr "An die obere Leiste pinnen"

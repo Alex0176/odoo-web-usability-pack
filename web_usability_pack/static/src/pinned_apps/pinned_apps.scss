@@ -1,0 +1,86 @@
+/* Copyright 2026 Biricon IT Services GmbH
+ * License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). */
+
+// pin button on the app tiles
+.o-app-menu-item .o_app {
+    .o-app-menu-item__pin {
+        position: absolute;
+        top: -6px;
+        right: -6px;
+        width: 24px;
+        height: 24px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        background: rgba(0, 0, 0, 0.55);
+        color: #fff;
+        font-size: 12px;
+        opacity: 0;
+        transition: opacity 0.15s;
+        cursor: pointer;
+        z-index: 1;
+
+        .fa {
+            transform: rotate(45deg);
+        }
+
+        &.pinned {
+            opacity: 1;
+            background: var(--o-brand-primary, #714b67);
+
+            .fa {
+                transform: none;
+            }
+        }
+    }
+}
+
+.o-app-menu-item:hover .o-app-menu-item__pin,
+.o-app-menu-item:focus .o-app-menu-item__pin,
+.o-app-menu-item__pin:focus {
+    opacity: 1;
+}
+
+// touch screens have no hover: always show the button
+@media (hover: none) {
+    .o-app-menu-item .o_app .o-app-menu-item__pin {
+        opacity: 0.9;
+    }
+}
+
+// pinned apps in the top bar
+.o_main_navbar {
+    .o_pinned_apps {
+        gap: 2px;
+
+        .o_pinned_app {
+            padding: 4px;
+            border-radius: 6px;
+            opacity: 0.85;
+
+            &:hover,
+            &.active {
+                opacity: 1;
+                background: rgba(255, 255, 255, 0.18);
+            }
+
+            .o_pinned_app_icon {
+                width: 24px;
+                height: 24px;
+                object-fit: contain;
+            }
+        }
+    }
+
+    // a line between the pinned apps and the other icons on the right
+    .o_pinned_apps_separator {
+        align-self: center;
+        flex-shrink: 0;
+        width: 1px;
+        height: 60%;
+        margin: 0 8px 0 6px;
+        background: currentColor;
+        opacity: 0.35;
+    }
+}

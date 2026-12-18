@@ -51,6 +51,12 @@
                     >
                         <field name="web_usability_form_full_width" />
                     </setting>
+                    <setting
+                        id="web_usability_pinned_apps_setting"
+                        help="Pin apps from the app tiles to the top bar, like pinning to the taskbar in Windows."
+                    >
+                        <field name="web_usability_pinned_apps" />
+                    </setting>
                 </block>
             </xpath>
         </field>

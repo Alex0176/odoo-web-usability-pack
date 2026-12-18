@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Copyright 2026 Biricon IT Services GmbH
+     License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). -->
+<templates xml:space="preserve">
+    <t t-inherit="web_responsive.AppMenuItem" t-inherit-mode="extension">
+        <xpath expr="//div[hasclass('o_app')]" position="inside">
+            <span
+                t-if="pinEnabled"
+                class="o-app-menu-item__pin"
+                t-att-class="{ pinned: isPinnedApp }"
+                role="button"
+                t-att-title="pinTitle"
+                t-on-click="onPinClick"
+            >
+                <i class="fa fa-thumb-tack" />
+            </span>
+        </xpath>
+    </t>
+</templates>

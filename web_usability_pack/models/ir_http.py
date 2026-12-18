@@ -13,4 +13,7 @@ class IrHttp(models.AbstractModel):
             result["web_usability_pack"] = self.env[
                 "res.config.settings"
             ]._web_usability_features()
+            result["web_usability_pack"][
+                "pinned_apps_list"
+            ] = self.env.user._web_pinned_app_names()
         return result

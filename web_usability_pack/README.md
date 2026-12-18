@@ -134,6 +134,16 @@ dialog for saving the web page. It is not active in dialogs.
 Removes the maximum width of form sheets. This only makes a visible difference
 on very wide screens.
 
+### Pinned apps in the top bar
+
+On the app tiles of the apps menu (from `web_responsive`) every tile gets a
+small pin button. Pinned apps appear as icons at the right of the top bar,
+set apart from the other icons by a thin line, like apps pinned to the taskbar
+in Windows. A click opens the app, a right click removes it from the bar (or
+use the pin button on the tile again). The choice is saved with the user
+(field `web_pinned_apps`), so it is the same on every device. Hidden on small
+screens.
+
 ## Required OCA modules
 
 Installing this module also installs the following modules of the
@@ -146,6 +156,7 @@ be available in the `addons_path`:
 | `web_remember_tree_column_width` | Remembers the column widths of lists (per browser) | LGPL-3 |
 | `web_widget_one2many_tree_line_duplicate` | Button to duplicate a line of a one2many list | AGPL-3 |
 | `web_chatter_position` | Chatter position (responsive, bottom, sided) per user | LGPL-3 |
+| `web_responsive` | Apps menu with tiles (needed for the pinned apps) | LGPL-3 |
 
 Things to know about them:
 
@@ -166,9 +177,8 @@ right). The options are stored as system parameters with the values
 `True` / `False`; a missing parameter means the default listed above. Users have
 to reload the page after a change.
 
-The settings are deliberately system wide and not per user: no field is added
-to the users, and the features do not get in the way of somebody who does not
-use them.
+The switches are system wide. The only per-user data is the list of pinned
+apps (`web_pinned_apps`), which each user may change for themselves.
 
 ## Technical notes
 
@@ -199,6 +209,13 @@ in a test database, open
 in the browser while logged in as an internal user.
 
 ## Deutsch
+
+* **Angepinnte Apps in der oberen Leiste:** Auf den App-Kacheln gibt es einen
+  kleinen Pin-Knopf. Angepinnte Apps stehen als Icons rechts oben in der Leiste,
+  durch eine dünne Linie von den übrigen Symbolen getrennt (wie „An Taskleiste
+  anheften" unter Windows). Klick öffnet die App, Rechtsklick entfernt sie aus
+  der Leiste (oder der Pin-Knopf auf der Kachel). Die Auswahl wird je Benutzer
+  gespeichert und gilt auf jedem Gerät.
 
 Kleine Erleichterungen für die tägliche Arbeit im Web-Client von Odoo 19
 (Community). Jede Funktion lässt sich einzeln abschalten.

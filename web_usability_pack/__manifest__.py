@@ -3,8 +3,8 @@
 {
     "name": "Web Usability Pack",
     "summary": "Pager at the bottom, page size and first/last page, undo/redo "
-    "in forms, jump to missing required fields, Ctrl+S and more",
-    "version": "19.0.1.0.0",
+    "in forms, jump to missing required fields, Ctrl+S, pinned apps in the top bar and more",
+    "version": "19.0.1.1.0",
     "category": "Web",
     "author": "Biricon IT Services GmbH",
     "website": "https://www.biricon.eu",
@@ -14,6 +14,7 @@
         "web",
         # OCA/web
         "web_chatter_position",
+        "web_responsive",
         "web_refresher",
         "web_remember_tree_column_width",
         "web_widget_one2many_tree_line_duplicate",
@@ -54,6 +55,16 @@
                 "after",
                 "web/static/src/views/form/form_controller.xml",
                 "web_usability_pack/static/src/form_undo/form_undo.xml",
+            ),
+            (
+                "after",
+                "web/static/src/webclient/navbar/navbar.xml",
+                "web_usability_pack/static/src/pinned_apps/navbar_pinned.xml",
+            ),
+            (
+                "after",
+                "web_responsive/static/src/components/apps_menu_item/apps_menu_item.xml",
+                "web_usability_pack/static/src/pinned_apps/app_menu_item_pin.xml",
             ),
         ],
         "web.assets_unit_tests": [

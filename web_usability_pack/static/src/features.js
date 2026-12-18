@@ -18,4 +18,5 @@ export const features = {
     pagerExtras: config.pager_extras !== false,
     unsavedTitle: config.unsaved_title !== false,
     formFullWidth: config.form_full_width === true,
+    pinnedApps: config.pinned_apps !== false,
 };

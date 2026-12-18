@@ -12,6 +12,7 @@ FEATURE_DEFAULTS = {
     "pager_extras": True,
     "unsaved_title": True,
     "form_full_width": False,
+    "pinned_apps": True,
 }
 PARAM_PREFIX = "web_usability_pack."
 
@@ -55,6 +56,12 @@ class ResConfigSettings(models.TransientModel):
     web_usability_form_full_width = fields.Boolean(
         string="Full-Width Forms",
         help="Let form sheets use the whole available width on large screens.",
+    )
+
+    web_usability_pinned_apps = fields.Boolean(
+        string="Pinned Apps in the Top Bar",
+        help="Let users pin apps from the app tiles to the top bar, like pinning "
+        "to the taskbar in Windows.",
     )
 
     @api.model

@@ -187,3 +187,43 @@ msgid ""
 "When saving fails, open the tab of the first missing required field and "
 "focus it."
 msgstr ""
+
+#. module: web_usability_pack
+#: model:ir.model.fields,field_description:web_usability_pack.field_res_users__web_pinned_apps
+msgid "Pinned Apps"
+msgstr ""
+
+#. module: web_usability_pack
+#: model:ir.model.fields,help:web_usability_pack.field_res_users__web_pinned_apps
+msgid "Technical names (XML ids) of the apps this user pinned to the top bar, separated by commas, in the order of pinning."
+msgstr ""
+
+#. module: web_usability_pack
+#: model:ir.model.fields,field_description:web_usability_pack.field_res_config_settings__web_usability_pinned_apps
+msgid "Pinned Apps in the Top Bar"
+msgstr ""
+
+#. module: web_usability_pack
+#: model:ir.model.fields,help:web_usability_pack.field_res_config_settings__web_usability_pinned_apps
+msgid "Let users pin apps from the app tiles to the top bar, like pinning to the taskbar in Windows."
+msgstr ""
+
+#. module: web_usability_pack
+#: model_terms:ir.ui.view,arch_db:web_usability_pack.res_config_settings_view_form
+msgid "Pin apps from the app tiles to the top bar, like pinning to the taskbar in Windows."
+msgstr ""
+
+#. module: web_usability_pack
+#: code:addons/web_usability_pack/static/src/pinned_apps/navbar_pinned.js:0
+msgid "right click to remove"
+msgstr ""
+
+#. module: web_usability_pack
+#: code:addons/web_usability_pack/static/src/pinned_apps/app_menu_item_pin.js:0
+msgid "Remove from the top bar"
+msgstr ""
+
+#. module: web_usability_pack
+#: code:addons/web_usability_pack/static/src/pinned_apps/app_menu_item_pin.js:0
+msgid "Pin to the top bar"
+msgstr ""
