@@ -9,7 +9,8 @@
                 class="o-app-menu-item__pin"
                 t-att-class="{ pinned: isPinnedApp }"
                 role="button"
-                t-att-title="pinTitle"
+                t-att-data-tooltip="pinTitle"
+                data-tooltip-position="bottom"
                 t-on-click="onPinClick"
             >
                 <i class="fa fa-thumb-tack" />
