@@ -8,12 +8,13 @@ import { NavBar } from "@web/webclient/navbar/navbar";
 import { getWebIconData } from "@web_responsive/components/apps_menu_tools.esm";
 import { _t } from "@web/core/l10n/translation";
 import { features } from "../features";
-import { pinnedState, togglePin } from "./pinned_apps";
+import { movePin, pinnedState, togglePin } from "./pinned_apps";
 
 patch(NavBar.prototype, {
     setup() {
         super.setup(...arguments);
         this.pinned = useState(pinnedState);
+        this.pinDrag = useState({ dragging: null, over: null });
         this.pinOrm = useService("orm");
     },
 
@@ -34,6 +35,34 @@ patch(NavBar.prototype, {
 
     pinnedIcon(app) {
         return getWebIconData(app);
+    },
+
+    onPinnedDragStart(ev, app) {
+        this.pinDrag.dragging = app.xmlid;
+        ev.dataTransfer.effectAllowed = "move";
+        ev.dataTransfer.setData("text/plain", app.xmlid);
+    },
+
+    onPinnedDragOver(ev, app) {
+        if (this.pinDrag.dragging) {
+            ev.preventDefault(); // allows the drop
+            ev.dataTransfer.dropEffect = "move";
+            this.pinDrag.over = app.xmlid;
+        }
+    },
+
+    onPinnedDrop(ev, app) {
+        ev.preventDefault();
+        const name = this.pinDrag.dragging;
+        this.onPinnedDragEnd();
+        if (name) {
+            movePin(this.pinOrm, name, app.xmlid);
+        }
+    },
+
+    onPinnedDragEnd() {
+        this.pinDrag.dragging = null;
+        this.pinDrag.over = null;
     },
 
     onPinnedUnpin(ev, app) {

@@ -140,7 +140,8 @@ On the app tiles of the apps menu (from `web_responsive`) every tile gets a
 small pin button. Pinned apps appear as icons at the right of the top bar,
 set apart from the other icons by a thin line, like apps pinned to the taskbar
 in Windows. A click opens the app, a right click removes it from the bar (or
-use the pin button on the tile again). The choice is saved with the user
+use the pin button on the tile again). The icons can be dragged to put them in
+the order you need. The choice is saved with the user
 (field `web_pinned_apps`), so it is the same on every device. Hidden on small
 screens.
 
@@ -214,7 +215,8 @@ in the browser while logged in as an internal user.
   kleinen Pin-Knopf. Angepinnte Apps stehen als Icons rechts oben in der Leiste,
   durch eine dünne Linie von den übrigen Symbolen getrennt (wie „An Taskleiste
   anheften" unter Windows). Klick öffnet die App, Rechtsklick entfernt sie aus
-  der Leiste (oder der Pin-Knopf auf der Kachel). Die Auswahl wird je Benutzer
+  der Leiste (oder der Pin-Knopf auf der Kachel). Die Icons lassen sich per
+  Ziehen und Ablegen in die gewünschte Reihenfolge bringen. Die Auswahl wird je Benutzer
   gespeichert und gilt auf jedem Gerät.
 
 Kleine Erleichterungen für die tägliche Arbeit im Web-Client von Odoo 19

@@ -42,3 +42,26 @@ export async function togglePin(orm, app) {
         throw error;
     }
 }
+
+/**
+ * Move a pinned app to the place of another one (drag and drop in the bar).
+ * Saved with the user like pinning itself.
+ */
+export async function movePin(orm, name, targetName) {
+    const before = [...pinnedState.names];
+    const from = before.indexOf(name);
+    const to = before.indexOf(targetName);
+    if (!features.pinnedApps || from < 0 || to < 0 || from === to) {
+        return;
+    }
+    const names = [...before];
+    names.splice(from, 1);
+    names.splice(to, 0, name);
+    pinnedState.names = names;
+    try {
+        await orm.write("res.users", [user.userId], { web_pinned_apps: names.join(",") });
+    } catch (error) {
+        pinnedState.names = before;
+        throw error;
+    }
+}

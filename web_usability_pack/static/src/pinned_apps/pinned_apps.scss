@@ -65,7 +65,16 @@
                 background: rgba(255, 255, 255, 0.18);
             }
 
+            &.o_pinned_dragging {
+                opacity: 0.35;
+            }
+
+            &.o_pinned_drop {
+                box-shadow: inset 2px 0 0 currentColor;
+            }
+
             .o_pinned_app_icon {
+                pointer-events: none;
                 width: 24px;
                 height: 24px;
                 object-fit: contain;

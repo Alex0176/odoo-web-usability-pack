@@ -11,12 +11,20 @@
                         t-as="pinnedApp"
                         t-key="pinnedApp.id"
                         class="o_pinned_app d-flex align-items-center"
-                        t-att-class="{ active: currentApp and currentApp.id === pinnedApp.id }"
+                        t-att-class="{
+                            active: currentApp and currentApp.id === pinnedApp.id,
+                            o_pinned_dragging: pinDrag.dragging === pinnedApp.xmlid,
+                            o_pinned_drop: pinDrag.over === pinnedApp.xmlid and pinDrag.dragging !== pinnedApp.xmlid,
+                        }"
                         t-att-href="getMenuItemHref(pinnedApp)"
                         t-att-data-tooltip="pinnedApp.name + ' (' + pinUnpinHint + ')'"
                         data-tooltip-position="bottom"
                         t-att-data-menu-xmlid="pinnedApp.xmlid"
-                        draggable="false"
+                        draggable="true"
+                        t-on-dragstart="(ev) => this.onPinnedDragStart(ev, pinnedApp)"
+                        t-on-dragover="(ev) => this.onPinnedDragOver(ev, pinnedApp)"
+                        t-on-drop="(ev) => this.onPinnedDrop(ev, pinnedApp)"
+                        t-on-dragend="onPinnedDragEnd"
                         t-on-click.prevent="() => this.onNavBarDropdownItemSelection(pinnedApp)"
                         t-on-contextmenu="(ev) => this.onPinnedUnpin(ev, pinnedApp)"
                     >
